@@ -17,7 +17,9 @@ manifest:
       revision: main 
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      # Not tracking main: it moved to Zephyr 4.1, which requires migrating
+      # boards/arm/eyelash_sofle to HWMv2. Keep in sync with .github/workflows/build.yml.
+      revision: v0.3
       import: app/west.yml
   self:
     path: config
